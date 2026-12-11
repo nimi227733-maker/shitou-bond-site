@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" href="data:," />
+<title>全皮肤美化跳转页</title>
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,Segoe UI,sans-serif;
+    min-height:100dvh;
+    background:linear-gradient(160deg,#bfdbfe 0%,#dbeafe 34%,#eff6ff 62%,#e0f2fe 100%);
+    color:#0f172a;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:20px 16px 28px;
+  }
+  .card{
+    width:100%;
+    max-width:460px;
+    background:#fff;
+    border-radius:24px;
+    box-shadow:0 20px 50px rgba(37,99,235,.16),0 4px 16px rgba(15,23,42,.06);
+    padding:38px 26px 28px;
+    text-align:center;
+  }
+  .mark{
+    width:56px;height:56px;margin:0 auto 18px;
+    border-radius:16px;
+    background:#eff6ff;
+    border:1px solid #dbeafe;
+    display:grid;place-items:center;
+    color:#2563eb;
+  }
+  h1{
+    margin:0;
+    font-size:36px;
+    line-height:1.15;
+    font-weight:800;
+    letter-spacing:.02em;
+    color:#111827;
+  }
+  .subtitle{
+    margin:10px 0 0;
+    font-size:15px;
+    line-height:1.5;
+    color:#64748b;
+  }
+  .tag{
+    display:inline-flex;align-items:center;gap:6px;
+    margin-top:16px;
+    padding:7px 14px;
+    border-radius:999px;
+    background:#eff6ff;
+    color:#2563eb;
+    font-size:13px;font-weight:600;
+    line-height:1;
+  }
+  .tag i{width:6px;height:6px;border-radius:50%;background:#3b82f6;display:inline-block}
+  .divider{height:1px;background:#f1f5f9;margin:26px 0 20px}
+  .section{
+    text-align:left;
+    font-size:14px;font-weight:700;color:#334155;
+    margin:0 2px 12px;
+    letter-spacing:.04em;
+  }
+  .links{display:grid;gap:12px}
+  .entry{
+    display:flex;align-items:center;gap:14px;
+    text-align:left;text-decoration:none;color:inherit;
+    background:#f8fafc;
+    border:1px solid #e2e8f0;
+    border-radius:16px;
+    padding:16px 16px;
+    min-height:72px;
+    transition:border-color .18s ease, background .18s ease, transform .18s ease;
+  }
+  .entry:hover,.entry:focus-visible{
+    background:#eff6ff;border-color:#bfdbfe;transform:translateY(-1px);outline:none;
+  }
+  .entry:active{transform:translateY(0)}
+  .icon{
+    flex:0 0 44px;width:44px;height:44px;border-radius:12px;
+    display:grid;place-items:center;
+    background:#fff;border:1px solid #e2e8f0;color:#2563eb;
+  }
+  .entry-main{flex:1;min-width:0}
+  .entry-title{font-size:15.5px;font-weight:700;line-height:1.35;color:#1e293b}
+  .entry-desc{margin-top:3px;font-size:13px;line-height:1.4;color:#94a3b8}
+  .arrow{flex:0 0 auto;color:#cbd5e1;font-size:20px;line-height:1}
+  .entry:hover .arrow{color:#3b82f6}
+  .note{margin:18px 6px 0;font-size:12.5px;line-height:1.6;color:#94a3b8}
+  @media (max-width:380px){
+    .card{padding:32px 20px 24px;border-radius:20px}
+    h1{font-size:32px}
+    .entry{padding:14px}
+    .entry-title{font-size:15px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .entry{transition:none}
+    .entry:hover{transform:none}
+  }
+</style>
+</head>
+<body>
+  <main class="card">
+    <div class="mark" aria-hidden="true">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9l-4.6 1.4L12 15l-1.9-4.6L5.5 9l4.6-1.4L12 3z"/><path d="M19 15l.7 1.8L21.5 17.5l-1.8.7L19 20l-.7-1.8-1.8-.7 1.8-.7L19 15z"/></svg>
+    </div>
+
+    <h1>全皮肤美化</h1>
+    <p class="subtitle">最新修复 Lk 全皮肤美化</p>
+    <div><span class="tag"><i></i>公益资源 · 免费分享</span></div>
+
+    <div class="divider" role="presentation"></div>
+
+    <p class="section">选择资源入口</p>
+
+    <nav class="links" aria-label="资源入口">
+      <a class="entry" href="https://drive.uc.cn/s/82b27be549cf4?public=1" data-entry="download">
+        <span class="icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 19h16"/></svg>
+        </span>
+        <span class="entry-main">
+          <span class="entry-title">全皮肤美化公益下载地址</span>
+          <span class="entry-desc" style="display:block">网盘合集 · 点击进入下载</span>
+        </span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
+      <a class="entry" href="https://pan.xunlei.com/s/VP8QvsCD_C7XQ8LQGGDUA2EkA1?pwd=e2ke" data-entry="repair">
+        <span class="icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 19h16"/></svg>
+        </span>
+        <span class="entry-main">
+          <span class="entry-title">修复器（无法使用搭配这个）</span>
+          <span class="entry-desc" style="display:block">迅雷网盘 · 点击进入下载</span>
+        </span>
+        <span class="arrow" aria-hidden="true">›</span>
+      </a>
+    </nav>
+
+    <p class="note">点击上方入口即可跳转到下载页面</p>
+  </main>
+
+<script>
+(function(){
+  var sid = sessionStorage.getItem('visit_sid'); var day = sessionStorage.getItem('visit_day'); if(!day){ day = new Date(Date.now()+8*3600*1000).toISOString().slice(0,10); sessionStorage.setItem('visit_day',day); }
+  if(!sid){ sid = Date.now().toString(36)+Math.random().toString(36).slice(2,10); sessionStorage.setItem('visit_sid',sid); }
+  function send(type,entry){
+    try{
+      var data = JSON.stringify({type:type,entry:entry||'',sid:sid,day:day,path:location.pathname,referrer:document.referrer||''});
+      if(navigator.sendBeacon){ navigator.sendBeacon('https://red-wood-d7d4.nimi227733.workers.dev/__visit', new Blob([data],{type:'text/plain'})); }
+      else { fetch('https://red-wood-d7d4.nimi227733.workers.dev/__visit',{method:'POST',headers:{'Content-Type':'text/plain'},body:data,keepalive:true,mode:'no-cors'}).catch(function(){}); }
+    }catch(e){}
+  }
+  send('visit');
+  setInterval(function(){ send('heartbeat'); }, 60000);
+  document.addEventListener('visibilitychange',function(){ if(document.visibilityState==='hidden') send('final'); });
+  window.addEventListener('pagehide',function(){ send('final'); });
+  document.querySelectorAll('[data-entry]').forEach(function(link){ link.addEventListener('click',function(){ send('click',link.getAttribute('data-entry')); }); });
+})();
+</script>
+</body>
+</html>
